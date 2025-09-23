@@ -41,6 +41,14 @@ export default function Component() {
       githubUrl: "https://github.com/mridul891/uilibrary",
       viewUrl: "https://crezium.vercel.app/",
     },
+     {
+      name: "Agency Website",
+      description:
+        "A Premium and Creative Agency That Develops Website and Apps For the Future.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI"],
+      githubUrl: "https://github.com/mridul891/Digital_Agency",
+      viewUrl: "https://creziumagency.vercel.app/",
+    },
     {
       name: "Landing Page",
       description:
