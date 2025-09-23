@@ -74,6 +74,12 @@ export default function Component() {
       technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI"],
       instaUrl: "https://www.instagram.com/_crezium/",
     },
+     {
+      name: "Software Developer",
+      description: "Software Developer at Kyushu Institute of Technology",
+      technologies: ["Python", "Numpy","Pandas", "Machine Learning"],
+      instaUrl: "",
+    },
   ];
 
   const icons = [
