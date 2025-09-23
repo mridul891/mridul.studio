@@ -69,16 +69,16 @@ export default function Component() {
 
   const experience = [
     {
+     name: "Software Developer",
+     description: "Software Developer at Kyushu Institute of Technology",
+     technologies: ["Python", "Numpy","Pandas", "Machine Learning"],
+     instaUrl: "",
+   },
+    {
       name: "Lead Full Stack Developer",
       description: "Lead Full Stack Developer at Crezium Creative Agency ",
       technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI"],
       instaUrl: "https://www.instagram.com/_crezium/",
-    },
-     {
-      name: "Software Developer",
-      description: "Software Developer at Kyushu Institute of Technology",
-      technologies: ["Python", "Numpy","Pandas", "Machine Learning"],
-      instaUrl: "",
     },
   ];
 
