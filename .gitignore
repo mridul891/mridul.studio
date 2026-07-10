@@ -18,6 +18,15 @@ yarn-error.log*
 
 # env files
 .env*
+!.env.example
+
+# local agent/editor metadata
+.cursor/
+.claude/
+.gemini/
+
+# os files
+.DS_Store
 
 # vercel
 .vercel
