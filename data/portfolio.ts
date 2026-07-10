@@ -83,15 +83,11 @@ export const education = {
 
 export const mainNavLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Components", href: "/components" },
-  { label: "Services", href: "/services" },
 ];
 
 export const socialLinks: SocialLink[] = [
   { label: "X (Twitter)", href: "https://x.com/work_pandey", icon: "x" },
   { label: "GitHub", href: "https://github.com/mridul891", icon: "github" },
-  { label: "Website", href: "https://mridul-studio.vercel.app", icon: "globe" },
   { label: "Email", href: "mailto:pandey.mridul.work@gmail.com", icon: "mail" },
   {
     label: "LinkedIn",
