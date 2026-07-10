@@ -49,9 +49,11 @@ export type ExperienceItem = {
 
 export const siteMeta = {
   title: "Mridul Pandey | Full-Stack Developer",
+  ogTitle: "Mridul Pandey - Full-Stack Developer Portfolio",
   description:
     "Mridul Pandey is a full-stack developer based in India. Explore projects, experience, and ways to collaborate.",
   ogImage: "/profilephoto.jpg",
+  ogImageAlt: "Mridul Pandey profile photo",
 };
 
 export const profile = {
